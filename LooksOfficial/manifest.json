@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Looks Official™",
+  "version": "1.1.0",
+  "description": "Everyone Is Verified For Me (Use For Prank People)",
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
