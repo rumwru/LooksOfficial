@@ -13,6 +13,13 @@ Jadi Sembari Mereka Menunggu,Mereka Bisa Menggunakan Ekstensi Firefox Ini Untuk 
 
 Segitu Dulu Gang!!
 
+<img src="Screenshots/Sebelum Dipakein LooksOfficial.png">
+Contoh Artist Non-Verified Tanpa LooksOfficial
+
+<img src="Screenshots/Contoh Artist Kalo Dipakein LooksOfficial.png">
+Contoh Artist Non-Verified Kalo Pake LooksOfficial [Followers Nambah Bukan Fitur Dari Kami]
+
+
 ## Authors
 
 - [@pteropanel](https://www.github.com/pteropanel)
